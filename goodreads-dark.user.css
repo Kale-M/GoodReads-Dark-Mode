@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name        Goodreads dark (Jade) theme
 @namespace   https://github.com/Kale-M/
-@version     1.10.1
+@version     1.10.3
 @license     MIT
 @author      Kale-M (https://github.com/Kale-M)
 @description Dark jade theme for Goodreads, including the redesigned book pages. Fork of obscuredetour/goodreads-dark.
@@ -1584,6 +1584,17 @@
   .reviewFooter>div[id*='comments_form_review'].brown_comment #comment_body_usertext,
   .shelfChooser input[type=text] {
     background-color: var(--asher)
+  }
+
+  /* My Books: status/sort bar pinned to the bottom of the list */
+  #pagestuff.infiniteFooter .buttons {
+    background-color: var(--bkg-nav);
+    border-top: 1px solid var(--border);
+    color: var(--txt-second);
+  }
+
+  #pagestuff label {
+    color: var(--txt-grey);
   }
 
   /* Remove top banner */
