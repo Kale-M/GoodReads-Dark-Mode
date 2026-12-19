@@ -1,4 +1,4 @@
-# Goodreads Dark Mode (Jade)
+# Goodreads Dark Mode
 
 A dark theme for [goodreads.com](https://www.goodreads.com) with jade accents. It covers Goodreads' redesigned pages, such as the book page, as well as the older ones.
 
@@ -27,6 +27,15 @@ and remove the comment markers around this section.
 - **Small fixes** to a few of the original rules.
 
 The original also shipped a greener "OG" variant. This fork has the default variant only.
+
+# Preview
+
+<img width="2560" height="1277" alt="goodreads2" src="https://github.com/user-attachments/assets/c56f6519-0517-47b9-9ef2-24e1f6137205" />
+<img width="2560" height="1277" alt="goodreads1" src="https://github.com/user-attachments/assets/d4f2656a-6974-4601-905c-399b2354c34b" />
+<img width="2560" height="1277" alt="brave_GWpa7wpPo0" src="https://github.com/user-attachments/assets/a0a90c3c-f2aa-4127-89b9-d60386e9ee72" />
+
+
+
 
 ## Install
 
