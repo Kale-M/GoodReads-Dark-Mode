@@ -8,17 +8,6 @@ A dark theme for [goodreads.com](https://www.goodreads.com) with jade accents. I
 
 This is a fork of [Goodreads Dark (Jade) theme](https://github.com/obscuredetour/goodreads-dark) by obscure detour, which was last updated in May 2020. Goodreads has rebuilt some of its pages since then, the book page among them, and the original theme only partly reaches those. This fork keeps the original look and extends it to the rebuilt pages.
 
-<!--
-## Preview
-
-To show screenshots here, add the three images below to an images/ folder
-and remove the comment markers around this section.
-
-![Book page](images/book-page.png)
-![Community reviews](images/reviews.png)
-![My Books](images/my-books.png)
--->
-
 ## What this fork changes
 
 - **Redesigned pages are themed.** On book pages the title and details, buttons, ratings breakdown, review search, shelf cards, header, footer, menus and pop-ups all use the dark palette, and long reviews fade into the page instead of ending in a white block.
@@ -28,7 +17,7 @@ and remove the comment markers around this section.
 
 The original also shipped a greener "OG" variant. This fork has the default variant only.
 
-# Preview
+## Preview
 
 <img width="2560" height="1277" alt="goodreads2" src="https://github.com/user-attachments/assets/c56f6519-0517-47b9-9ef2-24e1f6137205" />
 <img width="2560" height="1277" alt="goodreads1" src="https://github.com/user-attachments/assets/d4f2656a-6974-4601-905c-399b2354c34b" />
