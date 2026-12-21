@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name        Goodreads dark (Jade) theme
 @namespace   https://github.com/Kale-M/
-@version     1.10.8
+@version     1.10.10
 @license     MIT
 @author      Kale-M (https://github.com/Kale-M)
 @description Dark jade theme for Goodreads, including the redesigned book pages. Fork of obscuredetour/goodreads-dark.
@@ -1554,6 +1554,7 @@
 
   /* News & Interviews tweaks */
   .newsMainContent.mainContentFloat,
+  .newsColumn,
   #box {
     background: transparent;
   }
@@ -1947,6 +1948,17 @@
 
   .Button--secondary.Button--active:hover {
     background-color: var(--mystic);
+  }
+
+  /* Explore page: the featured article card has a fixed cream background */
+  .HomeHeroArticlePrimary {
+    background-color: var(--bkg-card);
+  }
+
+  .HomeHeroArticlePrimary,
+  .HomeHeroArticlePrimary__excerpt,
+  .HomeHeroArticlePrimary__excerpt a {
+    color: var(--txt-second);
   }
 
   .PageBanner .Alert {
